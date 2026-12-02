@@ -1,7 +1,9 @@
 import { useState } from "react";
-import emailjs from "@emailjs/browser";
 import Alert from "../components/Alert";
 import { Particles } from "../components/Particles";
+// Free, no-backend form delivery (https://formsubmit.co). Messages go to the inbox below.
+const FORM_ENDPOINT = "https://formsubmit.co/ajax/puneethvarma111@gmail.com";
+
 const Contact = () => {
   const [formData, setFormData] = useState({
     name: "",
@@ -28,20 +30,26 @@ const Contact = () => {
     setIsLoading(true);
 
     try {
-      console.log("Form submitted:", formData);
-      await emailjs.send(
-        "service_j4bmqir",
-        "template_06l7fe8",
-        {
-          from_name: formData.name,
-          to_name: "Puneeth",
-          from_email: formData.email,
-          to_email: "puneethvarma111@gmail.com",
-          message: formData.message,
-          time: new Date().toLocaleString(),
+      const response = await fetch(FORM_ENDPOINT, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
         },
-        "KWnZnklfmYJabydh3"
-      );
+        body: JSON.stringify({
+          name: formData.name,
+          email: formData.email, // used by FormSubmit as the reply-to address
+          message: formData.message,
+          _subject: `Portfolio contact from ${formData.name}`,
+          _template: "table",
+          _captcha: "false",
+          _honey: "",
+        }),
+      });
+      const result = await response.json().catch(() => ({}));
+      if (!response.ok || String(result.success) !== "true") {
+        throw new Error(result.message || `Request failed (${response.status})`);
+      }
       setIsLoading(false);
       setFormData({ name: "", email: "", message: "" });
       showAlertMessage("success", "Your message has been sent!");
