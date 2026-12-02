@@ -19,7 +19,7 @@ const About = () => {
           <div className="z-10">
             <p className="headtext">Hi, I'm Puneeth Palagiri</p>
             <p className="subtext">
-              Results-driven Frontend Developer with 2+ years of experience building scalable, high-performance web and mobile applications using React.js and Next.js.
+              Results-driven Frontend Developer with 2.5+ years of experience building scalable, high-performance web and mobile applications using React.js and Next.js.
             </p>
           </div>
           <div className="absolute inset-x-0 pointer-evets-none -bottom-4 h-1/2 sm:h-1/3 bg-gradient-to-t from-indigo" />

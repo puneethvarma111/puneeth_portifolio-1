@@ -1,5 +1,37 @@
 export const myProjects = [
   {
+    id: 11,
+    title: "Swiftlyy HRMS - Mobile App (Android & iOS)",
+    description:
+      "An HRMS SaaS platform's mobile app for attendance and clock-in, leave and holidays, payslips, and manager approvals, independently built in React Native and released end-to-end on Google Play and the App Store.",
+    subDescription: [
+      "Independently built the mobile app in React Native for attendance and clock-in, leave and holidays, payslips, and manager approvals.",
+      "Released it end-to-end on Google Play and the App Store, including app signing, builds, store listings, privacy disclosures, and store review.",
+      "App Store: https://apps.apple.com/us/app/swiftlyy-hrms/id6821891047",
+    ],
+    href: "https://play.google.com/store/apps/details?id=com.swifltyyhrms",
+    logo: `${import.meta.env.BASE_URL}assets/logos/react.svg`,
+    image: `${import.meta.env.BASE_URL}assets/coding-pov.png`,
+    category: "Work Experience",
+    tags: [
+      {
+        id: 1,
+        name: "React Native",
+        path: `${import.meta.env.BASE_URL}assets/logos/react.svg`,
+      },
+      {
+        id: 2,
+        name: "TypeScript",
+        path: `${import.meta.env.BASE_URL}assets/logos/javascript.svg`,
+      },
+      {
+        id: 3,
+        name: "REST APIs",
+        path: `${import.meta.env.BASE_URL}assets/logos/javascript.svg`,
+      },
+    ],
+  },
+  {
     id: 1,
     title: "OOGE - B2B Mobile Marketplace",
     description:
@@ -41,9 +73,10 @@ export const myProjects = [
     id: 2,
     title: "Intellora.ai - Admin Platform",
     description:
-      "A responsive SaaS admin dashboard for internal operations, ticket management, and real-time chat.",
+      "A responsive SaaS admin dashboard for internal operations, ticket management, real-time chat, and CRM lead management with lead lifecycle tracking.",
     subDescription: [
       "Built modules including dashboard, ticket management, real-time chat, and internal tools.",
+      "Built CRM lead management with a Kanban board for visual lead tracking, list-based views, and lead lifecycle workflows.",
       "Ensured consistent UI/UX across devices using Material UI.",
       "Implemented reusable component architecture for long-term scalability.",
       "Tech Stack: Next.js 13, Material UI, Redux Toolkit.",
@@ -65,7 +98,7 @@ export const myProjects = [
       },
       {
         id: 3,
-        name: "Redux",
+        name: "Redux Toolkit",
         path: `${import.meta.env.BASE_URL}assets/logos/reduxtoolkit.svg`,
       },
     ],
@@ -74,12 +107,13 @@ export const myProjects = [
     id: 3,
     title: "TripTools.ai - Itinerary System",
     description:
-      "A SaaS Itinerary Builder System for creating multi-step itineraries with PDF generation.",
+      "A SaaS Itinerary Builder System for creating multi-step itineraries with PDF generation, plus an embeddable Travel Widget SDK for partner websites (Rollup, small bundle).",
     subDescription: [
       "Designed and implemented a multi-step itinerary creation workflow.",
       "Integrated backend-driven templates using REST APIs.",
       "Collaborated with backend teams to integrate dynamic itinerary templates and PDF generation.",
-      "Tech Stack: Next.js, REST APIs.",
+      "Built an embeddable Travel Widget SDK for partner websites (Next.js 15, Rollup, small bundle): https://diy.triptools.site/",
+      "Tech Stack: Next.js, REST APIs, Rollup.",
     ],
     href: "https://triptools.ai/",
     logo: `${import.meta.env.BASE_URL}assets/logos/react.svg`,
@@ -94,6 +128,11 @@ export const myProjects = [
       {
         id: 2,
         name: "REST APIs",
+        path: `${import.meta.env.BASE_URL}assets/logos/javascript.svg`,
+      },
+      {
+        id: 3,
+        name: "Rollup",
         path: `${import.meta.env.BASE_URL}assets/logos/javascript.svg`,
       },
     ],
@@ -236,65 +275,6 @@ export const myProjects = [
       },
     ],
   },
-  {
-    id: 9,
-    title: "CRM System - Lead Management",
-    description: "A comprehensive CRM system for visual lead tracking and lifecycle management.",
-    subDescription: [
-      "Built Kanban board for visual lead tracking and developed list-based data management views.",
-      "Implemented complete lead lifecycle workflows.",
-      "Improved business visibility through intuitive UI/UX.",
-      "Tech Stack: Next.js, Redux Toolkit, Material UI.",
-    ],
-    href: "https://intellora.ai/",
-    logo: `${import.meta.env.BASE_URL}assets/logos/react.svg`,
-    image: `${import.meta.env.BASE_URL}assets/projects/intellora.png`,
-    category: "Work Experience",
-    tags: [
-      {
-        id: 1,
-        name: "Next.js",
-        path: `${import.meta.env.BASE_URL}assets/logos/nextjs.png`,
-      },
-      {
-        id: 2,
-        name: "Redux Toolkit",
-        path: `${import.meta.env.BASE_URL}assets/logos/reduxtoolkit.svg`,
-      },
-      {
-        id: 3,
-        name: "Material UI",
-        path: `${import.meta.env.BASE_URL}assets/logos/react.svg`,
-      },
-    ],
-  },
-  {
-    id: 10,
-    title: "Travel Widget SDK",
-    description: "A plug-and-play SDK for external partner websites to integrate travel features.",
-    subDescription: [
-      "Designed and developed a plug-and-play Travel Widget SDK.",
-      "Built modular SDK architecture for external partner websites.",
-      "Configured Rollup for optimized bundle generation and distribution.",
-      "Tech Stack: Next.js 15, Rollup, JavaScript.",
-    ],
-    href: "https://diy.triptools.site/",
-    logo: `${import.meta.env.BASE_URL}assets/logos/react.svg`,
-    image: `${import.meta.env.BASE_URL}assets/projects/triptools.png`,
-    category: "Work Experience",
-    tags: [
-      {
-        id: 1,
-        name: "Next.js 15",
-        path: `${import.meta.env.BASE_URL}assets/logos/nextjs.png`,
-      },
-      {
-        id: 2,
-        name: "Rollup",
-        path: `${import.meta.env.BASE_URL}assets/logos/javascript.svg`,
-      },
-    ],
-  },
 ];
 
 export const mySocials = [
@@ -318,8 +298,18 @@ export const mySocials = [
 export const experiences = [
   {
     title: "Frontend Developer",
+    job: "Swiftlyy",
+    date: "Aug 2026 – Present",
+    contents: [
+      "Independently built and released the Swiftlyy HRMS mobile app on Google Play and the App Store with React Native.",
+      "Integrated backend APIs for attendance, leave, payslips and approvals.",
+      "Built platform-admin dashboard screens for daily operations and tenant management (React, TypeScript).",
+    ],
+  },
+  {
+    title: "Frontend Developer",
     job: "Weblore Technologies Pvt Ltd",
-    date: "May 2025 – Present",
+    date: "May 2025 – Jul 2026",
     contents: [
       "Contributing to scalable B2B and SaaS platforms across mobile and web.",
       "Building production-ready applications, including OOGE (Mobile Marketplace), Intellora.ai Admin Platform, and TripTools.ai Itinerary Builder.",
@@ -329,7 +319,7 @@ export const experiences = [
   {
     title: "Frontend Developer",
     job: "Adharva Soft Labs Pvt. Ltd.",
-    date: "Jan 2024 – May 2025",
+    date: "Jun 2024 – Apr 2025",
     contents: [
       "Worked on e-commerce and B2B platforms delivering high-performance, responsive, and SEO-optimized applications.",
       "Developed EpicEnterprise (Commercial Kitchen Equipment E-commerce) from scratch.",
