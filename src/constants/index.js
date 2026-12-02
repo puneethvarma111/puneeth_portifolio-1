@@ -1,15 +1,18 @@
 export const myProjects = [
   {
-    id: 11,
-    title: "Swiftlyy HRMS - Mobile App (Android & iOS)",
+    id: 0,
+    title: "Swiftlyy HRMS",
     description:
-      "An HRMS SaaS platform's mobile app for attendance and clock-in, leave and holidays, payslips, and manager approvals, independently built in React Native and released end-to-end on Google Play and the App Store.",
+      "HRMS SaaS platform for Indian organisations. Independently built the React Native mobile app and released it on Google Play and the App Store. Also a core frontend contributor to the Swiftlyy HRMS web admin portal.",
     subDescription: [
-      "Independently built the mobile app in React Native for attendance and clock-in, leave and holidays, payslips, and manager approvals.",
-      "Released it end-to-end on Google Play and the App Store, including app signing, builds, store listings, privacy disclosures, and store review.",
+      "Built the mobile app in React Native from a single codebase for Android and iOS, covering attendance and clock-in, leave and holidays, payslips, and manager approvals.",
+      "Integrated the mobile app with backend REST APIs and owned app signing, store listings, privacy disclosures, store review, and release.",
+      "Built core modules of the web admin portal in React, TypeScript, Vite, Tailwind CSS, Redux Toolkit, TanStack Table, and shadcn/ui: employee onboarding, organization setup, attendance (geo punch, work from home, regularization, bulk upload/export), leave, holidays, payroll (salary templates, TDS, and IT declarations), and dashboard widgets.",
+      "Implemented tenant signup and setup-wizard flows, authentication (mobile/email verification and secure sign-in), policy configuration and acknowledgment, and payment/pricing screens.",
+      "Google Play: https://play.google.com/store/apps/details?id=com.swifltyyhrms",
       "App Store: https://apps.apple.com/us/app/swiftlyy-hrms/id6821891047",
     ],
-    href: "https://play.google.com/store/apps/details?id=com.swifltyyhrms",
+    href: "https://swiftlyy.ai/",
     logo: `${import.meta.env.BASE_URL}assets/logos/react.svg`,
     image: `${import.meta.env.BASE_URL}assets/coding-pov.png`,
     category: "Work Experience",
@@ -21,13 +24,18 @@ export const myProjects = [
       },
       {
         id: 2,
+        name: "React",
+        path: `${import.meta.env.BASE_URL}assets/logos/react.svg`,
+      },
+      {
+        id: 3,
         name: "TypeScript",
         path: `${import.meta.env.BASE_URL}assets/logos/javascript.svg`,
       },
       {
-        id: 3,
-        name: "REST APIs",
-        path: `${import.meta.env.BASE_URL}assets/logos/javascript.svg`,
+        id: 4,
+        name: "Vite",
+        path: `${import.meta.env.BASE_URL}assets/logos/vitejs.svg`,
       },
     ],
   },
@@ -112,7 +120,7 @@ export const myProjects = [
       "Designed and implemented a multi-step itinerary creation workflow.",
       "Integrated backend-driven templates using REST APIs.",
       "Collaborated with backend teams to integrate dynamic itinerary templates and PDF generation.",
-      "Built an embeddable Travel Widget SDK for partner websites (Next.js 15, Rollup, small bundle): https://diy.triptools.site/",
+      "Built an embeddable Travel Widget SDK for partner websites (Next.js 15, Rollup, small bundle).",
       "Tech Stack: Next.js, REST APIs, Rollup.",
     ],
     href: "https://triptools.ai/",
@@ -299,11 +307,12 @@ export const experiences = [
   {
     title: "Frontend Developer",
     job: "Swiftlyy",
-    date: "Aug 2026 – Present",
+    date: "August 2026 – Present",
     contents: [
-      "Independently built and released the Swiftlyy HRMS mobile app on Google Play and the App Store with React Native.",
-      "Integrated backend APIs for attendance, leave, payslips and approvals.",
-      "Built platform-admin dashboard screens for daily operations and tenant management (React, TypeScript).",
+      "Independently built and released the Swiftlyy HRMS mobile app (React Native) on Google Play and the App Store.",
+      "Core frontend contributor to the Swiftlyy HRMS web admin portal (React, TypeScript, Vite): employee onboarding, attendance, payroll, tenant signup, and dashboard widgets.",
+      "Owned mobile API integration, app signing, store listings, privacy disclosures, and store review.",
+      "Product: https://swiftlyy.ai/",
     ],
   },
   {
