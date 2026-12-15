@@ -4,11 +4,9 @@ These are the steps for adding a Google Map in a React web app and in a React Na
 
 The samples are illustrations you can adapt. Every key is the placeholder `YOUR_GOOGLE_MAPS_API_KEY`. There is no real key in this page.
 
-The screen below is Choose WFH location on iPhone, from Swiftlyy, an HRMS SaaS platform. The selected place is shown by its address name, Park Lane, Boiguda.
+The screen below is Choose WFH location on iPhone, from Swiftlyy, an HRMS SaaS platform. A search for Paradise, the map pin, and the selected address Park Lane, Boiguda sit above Current location and Confirm location.
 
 ![iPhone screenshot of the Swiftlyy HRMS Choose WFH location screen, with a search for Paradise, a map pin, and the address Park Lane, Boiguda.](https://puneethvarma111.github.io/puneeth_portifolio-1/assets/blog/wfh-choose-location-ios.png)
-
-The screen in the screenshot is the iPhone picker. A search for Paradise, the map pin, and the selected address Park Lane, Boiguda sit above Current location and Confirm location.
 
 ## 1. Install the web packages
 
