@@ -32,6 +32,10 @@ function Inline({ text }) {
   });
 }
 
+function contentsLabel(text) {
+  return stripMarkers(text).replace(/^\d+\.\s+/, "");
+}
+
 function imageSrc(src) {
   if (src.includes("wfh-choose-location")) {
     return `${import.meta.env.BASE_URL}assets/blog/wfh-choose-location-ios.png`;
@@ -50,13 +54,13 @@ const MarkdownBody = ({ source, slug }) => {
         <ol>
           {toc.map((item) => (
             <li key={item.id}>
-              <a href={`#/blog/${slug}/${item.id}`}>{stripMarkers(item.text)}</a>
+              <a href={`#/blog/${slug}/${item.id}`}>{contentsLabel(item.text)}</a>
               {item.children.length > 0 && (
                 <ol>
                   {item.children.map((child) => (
                     <li key={child.id}>
                       <a href={`#/blog/${slug}/${child.id}`}>
-                        {stripMarkers(child.text)}
+                        {contentsLabel(child.text)}
                       </a>
                     </li>
                   ))}
