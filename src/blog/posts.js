@@ -1,4 +1,11 @@
+import mapsGuide from "../../public/blog/google-maps-react-react-native-swiftlyy-hrms.md?raw";
+
 const cover = `${import.meta.env.BASE_URL}assets/blog/wfh-choose-location.png`;
+
+function readingMinutes(markdown) {
+  const words = markdown.split(/\s+/).filter(Boolean).length;
+  return Math.max(1, Math.round(words / 220));
+}
 
 export const posts = [
   {
@@ -6,9 +13,10 @@ export const posts = [
     title:
       "Google Maps integration in React and React Native: building location features for Swiftlyy HRMS",
     description:
-      "How I added Google Maps work-from-home pickers, Places autocomplete, and attendance punch locations on the Swiftlyy HRMS web admin and React Native app.",
+      "A step-by-step guide to the Google Maps work-from-home pickers, Places autocomplete, and attendance punch locations on the Swiftlyy HRMS web admin and React Native app.",
     date: "2026-12-15",
-    minutes: 8,
+    minutes: readingMinutes(mapsGuide),
+    markdown: mapsGuide,
     tags: ["React", "React Native", "Google Maps", "Places API"],
     cover,
     coverAlt:

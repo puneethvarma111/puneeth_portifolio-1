@@ -1,12 +1,9 @@
 import { useEffect } from "react";
 import { motion } from "motion/react";
-import GoogleMapsPost from "../blog/GoogleMapsPost";
+import MarkdownBody from "../blog/MarkdownBody";
+import PostActions from "../blog/PostActions";
 import { formatPostDate, getPost, posts } from "../blog/posts";
 import { absoluteUrl, pageUrl, usePageMeta } from "../blog/usePageMeta";
-
-const bodies = {
-  "google-maps-react-react-native-swiftlyy-hrms": GoogleMapsPost,
-};
 
 const fade = {
   hidden: { opacity: 0, y: 16 },
@@ -15,18 +12,23 @@ const fade = {
 
 const Blog = ({ route }) => {
   useEffect(() => {
-    window.scrollTo(0, 0);
-  }, [route.view, route.slug]);
+    const frame = requestAnimationFrame(() => {
+      if (route.view === "post" && route.anchor) {
+        const target = document.getElementById(route.anchor);
+        if (target) {
+          target.scrollIntoView();
+          return;
+        }
+      }
+      window.scrollTo(0, 0);
+    });
+    return () => cancelAnimationFrame(frame);
+  }, [route.view, route.slug, route.anchor]);
 
   if (route.view === "post") {
     const post = getPost(route.slug);
     if (!post) return <Missing slug={route.slug} />;
-    const Body = bodies[post.slug];
-    return (
-      <Article post={post}>
-        <Body />
-      </Article>
-    );
+    return <Article post={post} />;
   }
 
   return <BlogList />;
@@ -107,7 +109,7 @@ const BlogList = () => {
   );
 };
 
-const Article = ({ post, children }) => {
+const Article = ({ post }) => {
   usePageMeta({
     title: `${post.title} · Puneeth Varma`,
     description: post.description,
@@ -125,7 +127,7 @@ const Article = ({ post, children }) => {
       animate="visible"
       transition={{ duration: 0.45 }}
     >
-      <div className="mx-auto max-w-3xl">
+      <div className="mx-auto w-full min-w-0 max-w-3xl">
         <div className="flex flex-wrap gap-x-4 gap-y-2">
           <a href="#home" className="blog-back">
             ← Back to home
@@ -152,6 +154,7 @@ const Article = ({ post, children }) => {
               </li>
             ))}
           </ul>
+          <PostActions markdown={post.markdown} slug={post.slug} />
         </header>
         <figure className="mt-8 overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-b from-storm to-indigo">
           <img
@@ -162,7 +165,9 @@ const Article = ({ post, children }) => {
             className="mx-auto max-h-[70vh] w-auto"
           />
         </figure>
-        <div className="blog-prose mt-10">{children}</div>
+        <div className="blog-prose mt-10">
+          <MarkdownBody source={post.markdown} slug={post.slug} />
+        </div>
       </div>
     </motion.article>
   );

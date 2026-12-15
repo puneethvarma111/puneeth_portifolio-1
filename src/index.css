@@ -153,7 +153,12 @@ body {
 }
 
 .blog-prose {
-  @apply text-base leading-relaxed text-neutral-300 md:text-lg;
+  @apply max-w-full min-w-0 text-base leading-relaxed text-neutral-300 md:text-lg;
+}
+
+.blog-prose h2,
+.blog-prose h3 {
+  scroll-margin-top: 5.5rem;
 }
 
 .blog-prose h2 {
@@ -162,6 +167,10 @@ body {
 
 .blog-prose h3 {
   @apply mt-8 mb-3 text-xl font-semibold text-white;
+}
+
+.blog-prose strong {
+  @apply font-semibold text-white;
 }
 
 .blog-prose p,
@@ -174,20 +183,24 @@ body {
   @apply list-disc space-y-2 pl-5;
 }
 
+.blog-prose ol {
+  @apply list-decimal space-y-2 pl-5;
+}
+
 .blog-prose a {
   @apply text-aqua underline decoration-aqua/40 underline-offset-4 transition-colors hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-aqua/70 rounded-sm;
 }
 
 .blog-prose code {
-  @apply rounded bg-white/10 px-1.5 py-0.5 font-mono text-[0.9em] text-sand;
+  @apply rounded bg-white/10 px-1.5 py-0.5 font-mono text-[0.9em] text-sand break-words;
 }
 
 .blog-prose pre {
-  @apply overflow-x-auto rounded-2xl border border-white/10 bg-midnight p-4 text-sm leading-relaxed;
+  @apply max-w-full overflow-x-auto whitespace-pre rounded-2xl border border-white/10 bg-midnight p-4 font-mono text-sm leading-relaxed;
 }
 
 .blog-prose pre code {
-  @apply bg-transparent p-0 text-neutral-200;
+  @apply block w-max break-normal bg-transparent p-0 text-neutral-200;
 }
 
 .blog-prose figure {
@@ -196,4 +209,28 @@ body {
 
 .blog-prose figcaption {
   @apply mt-3 text-sm text-neutral-400;
+}
+
+.blog-action {
+  @apply inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-3 py-2 text-sm text-neutral-200 no-underline transition hover:-translate-y-0.5 hover:border-aqua/40 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-aqua/70;
+}
+
+.blog-toc {
+  @apply mb-10 rounded-2xl border border-white/10 bg-gradient-to-b from-storm to-indigo p-5;
+}
+
+.blog-toc > p {
+  @apply mb-3 text-sm tracking-wide text-sand uppercase;
+}
+
+.blog-toc ol {
+  @apply mb-0 list-decimal space-y-2 pl-5;
+}
+
+.blog-toc ol ol {
+  @apply mt-2 list-[circle] space-y-1 pl-5 text-sm;
+}
+
+.blog-toc a {
+  @apply text-neutral-200 no-underline decoration-transparent hover:text-white;
 }
