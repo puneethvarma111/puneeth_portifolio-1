@@ -139,3 +139,61 @@ body {
 .field-input-focus {
   @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/20;
 }
+
+#home,
+#about,
+#projects,
+#work,
+#contact {
+  scroll-margin-top: 5rem;
+}
+
+.blog-back {
+  @apply text-sm text-neutral-400 transition-colors hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-aqua/70 rounded-sm;
+}
+
+.blog-prose {
+  @apply text-base leading-relaxed text-neutral-300 md:text-lg;
+}
+
+.blog-prose h2 {
+  @apply mt-12 mb-4 text-2xl font-bold text-white md:text-3xl;
+}
+
+.blog-prose h3 {
+  @apply mt-8 mb-3 text-xl font-semibold text-white;
+}
+
+.blog-prose p,
+.blog-prose ul,
+.blog-prose ol {
+  @apply mb-4;
+}
+
+.blog-prose ul {
+  @apply list-disc space-y-2 pl-5;
+}
+
+.blog-prose a {
+  @apply text-aqua underline decoration-aqua/40 underline-offset-4 transition-colors hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-aqua/70 rounded-sm;
+}
+
+.blog-prose code {
+  @apply rounded bg-white/10 px-1.5 py-0.5 font-mono text-[0.9em] text-sand;
+}
+
+.blog-prose pre {
+  @apply overflow-x-auto rounded-2xl border border-white/10 bg-midnight p-4 text-sm leading-relaxed;
+}
+
+.blog-prose pre code {
+  @apply bg-transparent p-0 text-neutral-200;
+}
+
+.blog-prose figure {
+  @apply my-8;
+}
+
+.blog-prose figcaption {
+  @apply mt-3 text-sm text-neutral-400;
+}
