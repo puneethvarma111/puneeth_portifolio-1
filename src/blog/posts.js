@@ -1,6 +1,6 @@
 import mapsGuide from "../../public/blog/google-maps-react-react-native-swiftlyy-hrms.md?raw";
 
-const cover = `${import.meta.env.BASE_URL}assets/blog/wfh-choose-location.png`;
+const cover = `${import.meta.env.BASE_URL}assets/blog/wfh-choose-location-iphone.png`;
 
 function readingMinutes(markdown) {
   const words = markdown.split(/\s+/).filter(Boolean).length;
@@ -19,8 +19,10 @@ export const posts = [
     markdown: mapsGuide,
     tags: ["React", "React Native", "Google Maps", "Places API"],
     cover,
+    coverWidth: 1200,
+    coverHeight: 2470,
     coverAlt:
-      "Phone screenshot of the Swiftlyy HRMS Choose WFH location sheet: Places suggestions for Adhayatma over a Google Map, coordinates 12.97160, 77.59460, Use current location, and Save address.",
+      "iPhone showing the Swiftlyy HRMS Choose WFH location sheet: Places suggestions for Adhayatma over a Google Map, coordinates 12.97160, 77.59460, Use current location, and Save address.",
   },
 ];
 

@@ -65,7 +65,7 @@ const BlogList = () => {
           <li key={post.slug}>
             <a
               href={`#/blog/${post.slug}`}
-              className="group grid gap-6 rounded-2xl bg-gradient-to-b from-storm to-indigo p-4 transition duration-200 hover:-translate-y-1 sm:p-6 md:grid-cols-[minmax(0,1fr)_220px] md:items-center"
+              className="group grid gap-6 rounded-2xl bg-gradient-to-b from-storm to-indigo p-4 transition duration-200 hover:-translate-y-1 sm:p-6 md:grid-cols-[minmax(0,1fr)_18rem] md:items-center"
             >
               <div>
                 <p className="text-sm text-sand">
@@ -97,9 +97,9 @@ const BlogList = () => {
               <img
                 src={post.cover}
                 alt=""
-                width={720}
-                height={1280}
-                className="mx-auto h-72 w-auto max-w-full rounded-xl border border-white/10 object-contain object-top md:h-80"
+                width={post.coverWidth}
+                height={post.coverHeight}
+                className="mx-auto h-auto max-h-[28rem] w-auto max-w-full object-contain md:max-h-[34rem]"
               />
             </a>
           </li>
@@ -156,13 +156,13 @@ const Article = ({ post }) => {
           </ul>
           <PostActions markdown={post.markdown} slug={post.slug} />
         </header>
-        <figure className="mt-8 overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-b from-storm to-indigo">
+        <figure className="mt-8 flex justify-center">
           <img
             src={post.cover}
             alt={post.coverAlt}
-            width={720}
-            height={1280}
-            className="mx-auto max-h-[70vh] w-auto"
+            width={post.coverWidth}
+            height={post.coverHeight}
+            className="h-auto max-h-[min(78vh,52rem)] w-auto max-w-full object-contain"
           />
         </figure>
         <div className="blog-prose mt-10">
