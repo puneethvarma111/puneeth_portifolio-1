@@ -156,15 +156,6 @@ const Article = ({ post }) => {
           </ul>
           <PostActions markdown={post.markdown} slug={post.slug} />
         </header>
-        <figure className="mt-8 flex justify-center">
-          <img
-            src={post.cover}
-            alt={post.coverAlt}
-            width={post.coverWidth}
-            height={post.coverHeight}
-            className="blog-shot"
-          />
-        </figure>
         <div className="blog-prose mt-10">
           <MarkdownBody source={post.markdown} slug={post.slug} />
         </div>

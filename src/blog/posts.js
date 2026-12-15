@@ -20,8 +20,6 @@ export const posts = [
     cover,
     coverWidth: 1284,
     coverHeight: 2778,
-    coverAlt:
-      "iPhone screenshot of the Swiftlyy HRMS Choose WFH location screen: a search for Paradise, a map pin, the address Park Lane, Boiguda, Current location, and Confirm location.",
   },
 ];
 
