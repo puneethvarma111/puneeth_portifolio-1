@@ -1,0 +1,7 @@
+# Puneeth Varma
+
+> Portfolio of Puneeth Varma, a React and React Native developer. Notes from shipping the Swiftlyy HRMS mobile app and web admin.
+
+## Blog
+
+- [Google Maps integration in React and React Native: building location features for Swiftlyy HRMS](https://puneethvarma111.github.io/puneeth_portifolio-1/blog/google-maps-react-react-native-swiftlyy-hrms.md): Step-by-step guide to the Google Maps work-from-home pickers, Places autocomplete, and attendance punch locations on the Swiftlyy HRMS web admin and React Native app.
