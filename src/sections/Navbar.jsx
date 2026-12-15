@@ -1,39 +1,34 @@
 import { useState } from "react";
 import { motion } from "motion/react";
-function Navigation() {
+function Navigation({ onNavigate, blogActive }) {
+  const item = (href, label, current = false) => (
+    <li className="nav-li">
+      <a
+        className={`nav-link${current ? " text-white" : ""}`}
+        href={href}
+        aria-current={current ? "page" : undefined}
+        onClick={onNavigate}
+      >
+        {label}
+      </a>
+    </li>
+  );
+
   return (
     <ul className="nav-ul">
-      <li className="nav-li">
-        <a className="nav-link" href="#home">
-          Home
-        </a>
-      </li>
-      <li className="nav-li">
-        <a className="nav-link" href="#about">
-          About
-        </a>
-      </li>
-      <li className="nav-li">
-        <a className="nav-link" href="#projects">
-          Projects
-        </a>
-      </li>
-      <li className="nav-li">
-        <a className="nav-link" href="#work">
-          Work
-        </a>
-      </li>
-      <li className="nav-li">
-        <a className="nav-link" href="#contact">
-          Contact
-        </a>
-      </li>
+      {item("#home", "Home")}
+      {item("#about", "About")}
+      {item("#projects", "Projects")}
+      {item("#work", "Work")}
+      {item("#/blog", "Blog", blogActive)}
+      {item("#contact", "Contact")}
       <li className="nav-li">
         <a
           className="nav-link"
           href={`${import.meta.env.BASE_URL}Puneeth_Varma_React_Native_Frontend_Resume.pdf`}
           target="_blank"
           rel="noreferrer"
+          onClick={onNavigate}
         >
           Resume
         </a>
@@ -41,14 +36,16 @@ function Navigation() {
     </ul>
   );
 }
-const Navbar = () => {
+const Navbar = ({ blogActive = false }) => {
   const [isOpen, setIsOpen] = useState(false);
+  const closeMenu = () => setIsOpen(false);
   return (
     <div className="fixed inset-x-0 z-20 w-full backdrop-blur-lg bg-primary/40">
       <div className="mx-auto c-space max-w-7xl">
         <div className="flex items-center justify-between py-2 sm:py-0">
           <a
-            href="/"
+            href="#home"
+            onClick={closeMenu}
             className="text-xl font-bold transition-colors text-neutral-400 hover:text-white"
           >
             Puneeth
@@ -64,7 +61,7 @@ const Navbar = () => {
             />
           </button>
           <nav className="hidden sm:flex">
-            <Navigation />
+            <Navigation onNavigate={closeMenu} blogActive={blogActive} />
           </nav>
         </div>
       </div>
@@ -77,7 +74,7 @@ const Navbar = () => {
           transition={{ duration: 1 }}
         >
           <nav className="pb-5">
-            <Navigation />
+            <Navigation onNavigate={closeMenu} blogActive={blogActive} />
           </nav>
         </motion.div>
       )}
