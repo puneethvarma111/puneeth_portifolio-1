@@ -34,7 +34,7 @@ function Inline({ text }) {
 
 function imageSrc(src) {
   if (src.includes("wfh-choose-location")) {
-    return `${import.meta.env.BASE_URL}assets/blog/wfh-choose-location-iphone.png`;
+    return `${import.meta.env.BASE_URL}assets/blog/wfh-choose-location-ios.png`;
   }
   return src;
 }
@@ -108,10 +108,10 @@ const MarkdownBody = ({ source, slug }) => {
               <img
                 src={imageSrc(block.src)}
                 alt={block.alt}
-                width={1200}
-                height={2470}
+                width={1284}
+                height={2778}
                 loading="lazy"
-                className="mx-auto h-auto w-auto max-h-[70vh] max-w-full object-contain sm:max-h-[36rem]"
+                className="blog-shot"
               />
             </figure>
           );

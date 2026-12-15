@@ -162,7 +162,7 @@ const Article = ({ post }) => {
             alt={post.coverAlt}
             width={post.coverWidth}
             height={post.coverHeight}
-            className="h-auto max-h-[min(78vh,52rem)] w-auto max-w-full object-contain"
+            className="blog-shot"
           />
         </figure>
         <div className="blog-prose mt-10">

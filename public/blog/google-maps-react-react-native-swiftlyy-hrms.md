@@ -12,9 +12,9 @@ A work-from-home day needs an address stored on the employee. A manager later ne
 
 On 26 November 2026 I replaced the web work-from-home picker. It had been Leaflet. It became Google Maps. The same day, on mobile, I added `react-native-maps` and Places geocoding, and replaced an OpenStreetMap picker that ran inside a WebView. Native Maps SDK configuration and GPS fallback fixes landed with that change. The attendance punch map on the web followed in December 2026.
 
-![iPhone showing the Swiftlyy HRMS Choose WFH location sheet, with Places autocomplete over a Google Map.](https://puneethvarma111.github.io/puneeth_portifolio-1/assets/blog/wfh-choose-location-iphone.png)
+![iPhone screenshot of the Swiftlyy HRMS Choose WFH location screen, with a search for Paradise, a map pin, and the address Park Lane, Boiguda.](https://puneethvarma111.github.io/puneeth_portifolio-1/assets/blog/wfh-choose-location-ios.png)
 
-The sheet in the screenshot is the iPhone picker: search, a Google Map, the coordinates of the pin, Use current location, and Save address.
+The screen in the screenshot is the iPhone work-from-home picker. A search for Paradise, the map pin, and the selected address Park Lane, Boiguda sit above Current location and Confirm location.
 
 ## Setup
 
